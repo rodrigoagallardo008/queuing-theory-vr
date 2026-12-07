@@ -1,15 +1,15 @@
 # Queuing Theory VR Game
 
-Players staff a service counter in a virtual airport. Groups arrive at different intervals. Students change the service rate, watch the queue grow or shrink, and compare what they see in the terminal with the queue-length graph.
+Players staff an airport check-in counter. Across four levels, changes in arrival times and group size show up on the queue-length graph.
 
 ![Controls for the airport queue simulation in the player’s headset.](images/queue-game-controls.webp)
 
-The project was authored in Unity 6000.0.58f1. The archived coursework includes the four level scenes, queue simulation in C#, and the interface that connects the simulation to the player. This repository currently documents the game. The portfolio shows the four arrival patterns, the service-counter interface, and development footage.
+[Early headset sketch · rate panel and agent controls](https://video.wixstatic.com/video/8c6b75_27f3366028c64220bb1721fe5738c1c8/file)
+
+## Unity
+
+The [team repository](https://github.com/Verascens/AirportQueueUnity) contains the four levels, C# simulation, and controls. With upstream access, clone the project and open its root folder in Unity Hub with **6000.0.58f1**.
+
+[Portfolio](https://www.rodrigogallardo.com/queuing-theory-vr)
 
 **Team** · Rea Lavi, Rodrigo Gallardo, and Jenny Wang, MIT AeroAstro.
-
-[Illustrated project on Rodrigo Gallardo’s portfolio](https://www.rodrigogallardo.com/queuing-theory-vr)
-
-## Opening the Unity game
-
-The four airport levels, C# simulation, and interface live in the [AirportQueueUnity team repository](https://github.com/Verascens/AirportQueueUnity). With upstream access, clone the project, add the folder containing `Assets`, `Packages`, and `ProjectSettings` to Unity Hub, and select **6000.0.58f1**. The linked portfolio includes recordings of each level for readers without team access.
